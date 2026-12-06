@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brainerdlakesdock.com/sitemap.xml
